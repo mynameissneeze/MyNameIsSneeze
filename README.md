@@ -136,7 +136,7 @@ Sign my guest book!
 <br>
 
 <!-- PIXEL-START -->
-<img src="https://github.com/user-attachments/assets/849e5d87-7f16-4eab-85bb-da14dc70b70a" width="100">
+<img src="https://github.com/user-attachments/assets/16e12376-ba4d-4a22-a6e0-e2f4c2fabc8a" width="100">
 <!-- PIXEL-END -->
 <br>
 <img width="685" height="15" alt="60ed2c048d08142fadbf5819faa0d866" src="https://github.com/user-attachments/assets/d2387388-9491-4cb8-b099-4c070a23cf9c" />
